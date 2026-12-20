@@ -1,0 +1,356 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+}
+
+/* PAGE SETTINGS */
+
+.page {
+    min-height: 100vh;
+    width: 100%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.page.active {
+    display: flex;
+}
+
+
+/* PAGE 1: BLACK AND GOLD THEME */
+
+#page1 {
+    background:
+        radial-gradient(ellipse at top, #292014, #100e0b 55%, #050505);
+    color: #e8c878;
+    overflow: auto;
+}
+
+.welcome-content {
+    width: 100%;
+    max-width: 850px;
+    padding: 35px 20px;
+}
+
+.small-title {
+    color: #d9b765;
+    font-size: 13px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.gold-line {
+    width: 100px;
+    height: 2px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #e8c878,
+        transparent
+    );
+    margin: 20px auto;
+}
+
+#page1 h1 {
+    color: #f1d58b;
+    font-size: clamp(38px, 7vw, 65px);
+    font-weight: normal;
+    text-shadow: 0 0 18px #a77b2b;
+}
+
+#page1 h2 {
+    color: #e5bd65;
+    font-size: clamp(45px, 8vw, 75px);
+    margin: 10px 0 25px;
+}
+
+.navya-photo-frame {
+    width: 270px;
+    height: 340px;
+    margin: 25px auto;
+    padding: 8px;
+    border: 3px solid #d5ad55;
+    border-radius: 18px;
+    box-shadow: 0 0 25px #9b742d;
+    background: #17120b;
+}
+
+.navya-photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+}
+
+#page1 .welcome-message {
+    color: #e8d9b5;
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+#page1 button {
+    background: linear-gradient(135deg, #f4d78a, #b7862d);
+    color: #17110a;
+    border: 1px solid #ffe6a6;
+    padding: 15px 35px;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 15px #8d682c;
+}
+
+#page1 button:hover {
+    background: #ffe6a6;
+    transform: scale(1.05);
+}
+
+.bottom-text {
+    color: #c5a45d;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-top: 30px;
+}
+
+
+/* PAGE 2: MESSAGE DESIGN */
+
+#page2 {
+    background: linear-gradient(135deg, #fff0f3, #f9d5df);
+}
+
+.message-content {
+    width: 100%;
+    max-width: 1200px;
+    padding: 25px;
+}
+
+.message-content > h1 {
+    color: #b64f75;
+    font-size: 48px;
+    margin-bottom: 30px;
+}
+
+.message-layout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.photo-placeholder {
+    flex: 1;
+    min-width: 0;
+}
+
+.photo-placeholder img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    border: 9px solid white;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #d99aaa;
+}
+
+.birthday-note {
+    flex: 1;
+    background: #fff9fa;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: left;
+    line-height: 1.8;
+    box-shadow: 0 5px 20px #e6b9c7;
+}
+
+.birthday-note h2 {
+    color: #c65c83;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.birthday-note p {
+    color: #654452;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.birthday-note h3 {
+    color: #d45b83;
+    margin-top: 15px;
+}
+
+.page-buttons {
+    margin-top: 25px;
+}
+
+.page-buttons button {
+    background: #dc7294;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 17px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.page-buttons button:hover {
+    background: #bd5277;
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+    .message-layout {
+        flex-direction: column;
+    }
+
+    .photo-placeholder img {
+        height: 400px;
+    }
+
+    .birthday-note {
+        width: 100%;
+    }
+
+    .message-content > h1 {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .navya-photo-frame {
+        width: 230px;
+        height: 290px;
+    }
+
+    .small-title {
+        letter-spacing: 2px;
+    }
+}
+/* PAGE 3: MEMORY GALLERY */
+
+#page3 {
+    background: linear-gradient(135deg, #fff0f3, #f8dfbd);
+}
+
+.memories-content {
+    width: 100%;
+    max-width: 1100px;
+    padding: 25px;
+}
+
+.memories-content h1 {
+    color: #b64f75;
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.memories-subtitle {
+    color: #80566a;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.memory-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.memory-gallery img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border: 7px solid white;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px #d99aaa;
+    transition: transform 0.3s;
+}
+
+.memory-gallery img:hover {
+    transform: scale(1.04);
+}
+
+@media (max-width: 700px) {
+    .memory-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .memory-gallery img {
+        height: 190px;
+    }
+
+    .memories-content h1 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 400px) {
+    .memory-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+.memory-gallery img:first-child {
+    grid-column: 1 / -1;
+    height: 450px;
+    object-fit: contain;
+}
+/* SIMPLE NATURAL PHOTO */
+
+.final-photo {
+    margin: 20px auto;
+    text-align: center;
+}
+
+.final-photo img {
+    width: 280px;
+    height: auto;
+    display: block;
+    margin: auto;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    object-fit: contain;
+}
+
+/* PAGE 4: PHOTO ONLY */
+
+#page4 {
+    background: white;
+}
+
+.final-photo {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.final-photo img {
+    max-width: 90%;
+    max-height: 90vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
